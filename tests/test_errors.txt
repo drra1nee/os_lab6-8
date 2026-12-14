@@ -1,0 +1,8 @@
+create 10
+create 10
+remove 99
+ping 99
+exec 99 Key1
+exec 10 Bad_Key! 5
+exec 10 Key1 abc
+exit

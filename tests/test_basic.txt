@@ -1,0 +1,22 @@
+create 10
+create 20
+create 30
+create 40 999
+create 50
+ping 10
+ping 20
+ping 30
+ping 40
+ping 50
+ping 99
+exec 10 MyVar
+exec 10 MyVar 5
+exec 30 MyVar
+exec 10 MyVar
+exec 10 MyVar 7
+exec 10 MyVar
+exec 40 Key40 400
+exec 50 Key50 -500
+exec 40 Key40
+exec 50 Key50
+exit

@@ -1,0 +1,27 @@
+create 10
+create 20
+create 30
+create 40
+create 50
+exec 10 v10 100
+exec 20 v20 200
+exec 30 v30 300
+exec 40 v40 400
+exec 50 v50 500
+remove 10
+ping 10
+ping 20
+ping 30
+ping 40
+ping 50
+exec 20 v20
+exec 30 v30
+exec 40 v40
+exec 50 v50
+remove 20
+ping 20
+ping 30
+ping 40
+ping 50
+exec 40 v40
+exit
